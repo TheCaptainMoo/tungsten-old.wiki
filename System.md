@@ -51,7 +51,7 @@ while <age <= 2>{
 
 
 # If Statements
-Executes lines 'a' to 'b' **if** a condition is met. 
+Executes lines 'a' to 'b' **if** a condition is met. **Note: If statements are dodgy with string and boolean values. Use at own risk.**
 ```c++
 => int num;
 if <num == 12>{
