@@ -1,5 +1,5 @@
 # Activate
-Activates different components for use in the script.
+Activates different components for use in the script. Used only at the start of the script. 
 ```c++
 $ <System>;
 $ <Variables>;
@@ -19,6 +19,7 @@ print var1 [ is cool];
 /* Output: Moo is cool */
 ```
 
+
 # Printin
 Displays data inline.
 ```c++
@@ -34,4 +35,60 @@ printin [but this is not];
 /*         but this is not */
 ```
 
-# 
+
+# While Loops
+Loops through lines 'a' to 'b' **while** a condition is met.
+```c++
+int age: 0;
+while <age <= 2>{
+   print age;
+   update int age: (age + 1);
+}
+/* Output: 0 */
+/*         1 */
+/*         2 */
+```
+
+
+# If Statements
+Executes lines 'a' to 'b' **if** a condition is met. 
+```c++
+=> int num;
+if <num == 12>{
+   print [This number is 12];
+}
+/* num: 12 */
+/* Output: This number is 12 */
+
+/* num: 100 */
+/* No Output */
+```
+
+
+# Functions
+Executes lines 'a' to 'b' when called, passing through given parameters.
+```c++
+/* Note: Functions need at least 1 parameter to run. */ [Subject To Change]
+funct hello <n>{
+   print [Hello there];
+}
+
+hello <[1]>;
+/* Output: Hello there */
+hello <>;
+/* Output: Hello there */
+
+/* When calling functions with 'no' parameters, the arguments can be left blank to give the same result. */ [Subject To Change]
+
+```
+```c++
+funct person <name, age>{
+   print name [ is ] age;
+}
+
+/* Note: All arguments must be surrounded in [] to ensure proper formatting, */
+person <[Jeremy], [22]>;
+/* Output: Jeremy is 22 */
+person <[Moo], [207]>;
+/* Output: Moo is 207 */
+```
