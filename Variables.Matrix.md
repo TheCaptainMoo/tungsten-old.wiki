@@ -41,4 +41,3 @@ int index: 0;
 print names<index>;
 /* No Output */
 ```
--
