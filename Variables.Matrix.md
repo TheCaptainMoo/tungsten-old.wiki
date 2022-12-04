@@ -41,3 +41,4 @@ int index: 0;
 print names<index>;
 /* No Output */
 ```
+- Matrices are only 1 Dimensional
