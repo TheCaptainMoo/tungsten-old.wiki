@@ -25,7 +25,7 @@ Displays data inline.
 ```c++
 printin [tungsten is];
 printin [ really cool];
-/* Output: this is really cool */
+/* Output: tungsten is really cool */
 ```
 ```c++
 printin [this is];
