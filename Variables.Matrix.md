@@ -33,8 +33,12 @@ print person<0> [ ] person<1>;
 ```
 
 # Current Limitations
-As the Matrix is a new feature, there are several current limitations.
+As the Matrix is a new feature, there are current limitations such as:
 - Variables cannot be used for matrix positions e.g.
 ```c++
-
+mat names: <[Joe], [Carl]>;
+int index: 0;
+print names<index>;
+/* No Output */
 ```
+-
