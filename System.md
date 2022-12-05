@@ -48,10 +48,29 @@ while <age <= 2>{
 /*         1 */
 /*         2 */
 ```
+```c++
+bool thing: false;
+int num: 0;
 
+/* Note: Expressions must start with capitals. E.g. True & False NOT true & false */
+while <thing != True>{
+   print num;	
+   if <num == 2>{
+      update bool thing: true;
+   }
+   print thing;
+   update int num: (num + 1);
+}
+/* Output: 0 */
+/*         False */
+/*         1 */
+/*         False */
+/*         2 */
+/*         True */
+```
 
 # If Statements
-Executes lines 'a' to 'b' **if** a condition is met. **Note: If statements are dodgy with string and boolean values. Use at own risk.**
+Executes lines 'a' to 'b' **if** a condition is met. **Note: If statements are dodgy with string values. Use at own risk.**
 ```c++
 => int num;
 if <num == 12>{
