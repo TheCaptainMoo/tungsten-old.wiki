@@ -2,7 +2,6 @@
 A Matrix (Array) is a typeless collection of values.
 
 # Applying A Matrix
-Full Code Example
 ```c++
 $ <System>;
 $ <Variables.Matrix>;
@@ -30,6 +29,23 @@ mat person <name, age>;
 
 print person<0> [ ] person<1>;
 /* Output: Billy 20 */
+```
+```c++
+$ <System>;
+$ <Variables>;
+$ <Variables.Matrix>;
+
+mat greetings: <[Hello], [Hi], [Heehoo], [Whatcha Doing]>; 
+
+print greetings<0> [, ] greetings<3>;
+/* Output: Hello, Whatcha Doing */
+
+/* Note: Matrices have variable length */
+update mat greetings: <[Hello there], [How are you?]>;
+/* Note: When updating, the entire matrix is overwritten */ [Subject To Change]
+
+print greetings<0> [, ] greetings<1>;
+/* Output: Hello there, How are you? */
 ```
 
 # Current Limitations
