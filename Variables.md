@@ -1,3 +1,6 @@
+# About - Variables
+Please note that all variables are global and local variables do not currently exist. To avoid problems, use the 'delete' keyword to remove variables. 
+
 # String
 Creates a variable that represents an array of characters.
 ```c++
