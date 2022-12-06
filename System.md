@@ -10,10 +10,15 @@ $ <Variables>;
 # Print
 Displays data with the addition of a new line.
 ```c++
+$ <System>;
+
 print [This is some data];
 /* Output: This is some data */
 ```
 ```c++
+$ <System>;
+$ <Variables>;
+
 string var1: [Moo];
 print var1 [ is cool];
 /* Output: Moo is cool */
@@ -23,11 +28,15 @@ print var1 [ is cool];
 # Printin
 Displays data inline.
 ```c++
+$ <System>;
+
 printin [tungsten is];
 printin [ really cool];
 /* Output: tungsten is really cool */
 ```
 ```c++
+$ <System>;
+
 printin [this is];
 print [ on the same line.];
 printin [but this is not];
@@ -39,6 +48,9 @@ printin [but this is not];
 # While Loops
 Loops through lines 'a' to 'b' **while** a condition is met.
 ```c++
+$ <System>;
+$ <Variables>;
+
 int age: 0;
 while <age <= 2>{
    print age;
@@ -49,6 +61,9 @@ while <age <= 2>{
 /*         2 */
 ```
 ```c++
+$ <System>;
+$ <Variables>;
+
 bool thing: false;
 int num: 0;
 
@@ -72,6 +87,9 @@ while <thing != True>{
 # If Statements
 Executes lines 'a' to 'b' **if** a condition is met. **Note: If statements are dodgy with string values. Use at own risk.**
 ```c++
+$ <System>;
+$ <Variables>;
+
 => int num;
 if <num == 12>{
    print [This number is 12];
@@ -87,6 +105,8 @@ if <num == 12>{
 # Functions
 Executes lines 'a' to 'b' when called, passing through given parameters.
 ```c++
+$ <System>;
+
 /* Note: Functions need at least 1 parameter to run. */ [Subject To Change]
 funct hello <n>{
    print [Hello there];
@@ -101,6 +121,9 @@ hello <>;
 
 ```
 ```c++
+$ <System>;
+
+/* Note: Parameters do not require the 'Variables' namespace */
 funct person <name, age>{
    print name [ is ] age;
 }
