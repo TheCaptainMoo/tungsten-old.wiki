@@ -50,11 +50,4 @@ print greetings<0> [, ] greetings<1>;
 
 # Current Limitations
 As the Matrix is a new feature, there are current limitations such as:
-- Variables cannot be used for matrix positions e.g.
-```c++
-mat names: <[Joe], [Carl]>;
-int index: 0;
-print names<index>;
-/* No Output */
-```
 - Matrices are only 1 Dimensional
