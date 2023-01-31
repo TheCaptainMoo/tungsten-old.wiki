@@ -85,7 +85,7 @@ while <thing != True>{
 ```
 
 # If Statements
-Executes lines 'a' to 'b' **if** a condition is met. **Note: If statements are dodgy with string values. Use at own risk.**
+Executes lines 'a' to 'b' **if** a condition is met.
 ```c++
 $ <System>;
 $ <Variables>;
@@ -100,6 +100,23 @@ if <num == 12>{
 /* num: 100 */
 /* No Output */
 ```
+```c++
+$ <System>;
+$ <Variables>;
+
+print [What is your favourite flavour of icecream?];
+=> string flavour;
+print flavour [ is my favourite too!];
+
+if <flavour == [Blue berry]>{
+	print [NO WAY];
+}
+
+if <[Blue berry] == flavour>{
+	print [YES WAY];
+}
+```
+
 
 
 # Functions
